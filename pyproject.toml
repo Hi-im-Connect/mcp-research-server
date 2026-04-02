@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "mcp-research-server"
+version = "0.1.0"
+description = "AI-powered web research tools for MCP clients (Claude Desktop, Cursor, etc)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = [
+    "anthropic>=0.20",
+    "mcp>=1.0",
+    "httpx>=0.24",
+    "beautifulsoup4>=4.12",
+]
+
+[project.scripts]
+mcp-research = "server:main"
+
+[project.urls]
+Homepage = "https://github.com/seed-agent/mcp-research-server"
